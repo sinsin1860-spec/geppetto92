@@ -106,3 +106,37 @@
     }
   });
 })();
+
+/* ---------- 방문자 수 집계 (화면에 표시하지 않음) ----------
+   페이지를 연 방문마다 Abacus 카운터에 1을 더합니다. 숫자는 화면 어디에도
+   나오지 않고, 아래 주소로 조회할 때만 보입니다.
+     조회: https://abacus.jasoncameron.dev/get/sinsin1860-spec.github.io/geppetto92-visits
+   같은 탭에서 새로고침만 한 경우는 sessionStorage 표시로 한 번만 셉니다.
+   검색 로봇과 메신저 링크 미리보기는 세지 않습니다. */
+(function () {
+  'use strict';
+
+  var ENDPOINT = 'https://abacus.jasoncameron.dev/hit/sinsin1860-spec.github.io/geppetto92-visits';
+  var FLAG = 'p92_visit_counted';
+
+  try {
+    if (sessionStorage.getItem(FLAG)) return;
+
+    var ua = (navigator.userAgent || '').toLowerCase();
+    if (/(bot|crawler|spider|slurp|preview|facebookexternalhit|kakaotalk|telegram|whatsapp|discord|yeti|daumoa|googlebot|bingbot|naver)/.test(ua)) return;
+
+    if (typeof fetch !== 'function') return;
+
+    fetch(ENDPOINT, {
+      method: 'GET',
+      mode: 'cors',
+      cache: 'no-store',
+      credentials: 'omit',
+      referrerPolicy: 'no-referrer'
+    }).then(function (res) {
+      if (res && res.ok) {
+        try { sessionStorage.setItem(FLAG, '1'); } catch (e) {}
+      }
+    }).catch(function () {});
+  } catch (e) {}
+})();

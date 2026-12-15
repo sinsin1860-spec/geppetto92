@@ -28,6 +28,17 @@
    - `gallery-01.jpg` ~ `gallery-09.jpg`는 이전 작업 사진으로, 지금 페이지에는 쓰이지 않습니다.
 3. 문구·연락처는 `index.html` 안에서 수정합니다. 구조화 데이터(JSON-LD)도 `index.html` `<head>`에 함께 있습니다.
 
+## 방문자 수 집계 (화면에 나오지 않음)
+
+방문자 수는 화면에 표시하지 않고 `script.js` 맨 아래에서 몰래 셉니다. 무료 카운터 API **Abacus**(`abacus.jasoncameron.dev`, 회원가입·결제 없음, CORS 허용)를 씁니다.
+
+- 집계: 페이지를 열 때마다 `https://abacus.jasoncameron.dev/hit/sinsin1860-spec.github.io/geppetto92-visits` 로 요청 → 카운터 +1
+- 조회(터미널): `curl -s https://abacus.jasoncameron.dev/get/sinsin1860-spec.github.io/geppetto92-visits` → `{"value":N}`
+- 조회(브라우저): 같은 주소를 주소창에 열면 `{"value":N}` 이 보입니다.
+- 같은 탭에서 새로고침만 한 경우는 `sessionStorage` 표시(`p92_visit_counted`)로 한 번만 셉니다. 탭을 닫았다 다시 열면 새 방문으로 셉니다.
+- 검색 로봇(bot/crawler 등)과 카카오톡·페이스북 등 링크 미리보기 접속은 세지 않습니다.
+- 숫자를 화면에 보여 주고 싶어지면 `index.html`에 빈 요소를 두고 `script.js`의 `then()` 안에서 `res.json()` 값으로 채우면 됩니다.
+
 ## 안내 문구 원칙
 
 - 확인된 정보만 적습니다: 상호, 주소, 전화 `010-9529-1860`, 인스타그램 `@geppetto92gil`, 네이버 플레이스, 블로그, 제작 기간 약 10~15일, 맞춤 승마화 30만 원부터.
