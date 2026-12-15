@@ -627,3 +627,5 @@ p{margin:0 0 1.15rem}
   .foot__grid{grid-template-columns:1fr;gap:1.6rem}
   .foot__links{flex-direction:row;gap:1.4rem;flex-wrap:wrap}
 }
+
+.shot__note{display:block;margin-top:2px;font-size:.82em;font-weight:400;letter-spacing:.01em;opacity:.72}
