@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sinsin1860-spec.github.io/geppetto92/sitemap.xml
