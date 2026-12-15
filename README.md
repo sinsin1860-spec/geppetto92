@@ -3,7 +3,11 @@
 제주시 이도이동의 맞춤 수제 승마화 공방 **제페토92**의 공식 홈페이지입니다.
 
 - 공개 주소: https://sinsin1860-spec.github.io/geppetto92/
-- GitHub Pages: `main` 브랜치 루트(`/`)에서 배포
+- 배포: GitHub Pages가 **`gh-pages` 브랜치 루트(`/`)** 를 바라보고 있습니다. `main`에 수정한 뒤 `gh-pages`로도 함께 올려야 사이트에 반영됩니다.
+  ```
+  git push origin main && git push origin main:gh-pages
+  ```
+  (Pages 설정 화면에서 Source를 `main` / `(root)`로 바꾸면 `gh-pages` 없이 `main`만 올려도 됩니다.)
 
 ## 구성
 
@@ -19,7 +23,7 @@
 
 1. 이 저장소에서 파일을 고치고 `main` 브랜치에 커밋하면 1~2분 뒤 사이트에 반영됩니다.
 2. 사진을 바꾸려면 `assets/`의 같은 이름 파일을 교체하면 됩니다.
-   - `hero.jpg` (첫 화면), `studio.jpg`, `outdoor.jpg`, `gallery-01.jpg` ~ `gallery-08.jpg`, `og-image.jpg` (SNS 공유용 1200×630)
+   - `hero.jpg` (첫 화면), `studio.jpg`, `outdoor.jpg`, `gallery-01.jpg` ~ `gallery-09.jpg`, `og-image.jpg` (SNS 공유용 1200×630)
 3. 문구·연락처는 `index.html` 안에서 수정합니다. 구조화 데이터(JSON-LD)도 `index.html` `<head>`에 함께 있습니다.
 
 ## 안내 문구 원칙
