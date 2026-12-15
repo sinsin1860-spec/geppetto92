@@ -274,7 +274,7 @@ p{margin:0 0 1.15rem}
 /* ==========================================================================
    Section shell
    ========================================================================== */
-.section{padding-block:clamp(4.2rem,8.5vw,7.6rem)}
+.section{padding-block:clamp(4.2rem,8.5vw,7.6rem);scroll-margin-top:var(--head-h)}
 .sec-head{max-width:640px;margin-bottom:clamp(2.4rem,4.5vw,3.6rem)}
 .sec-head__lead{color:var(--muted);margin:0;max-width:36em}
 
