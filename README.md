@@ -23,9 +23,11 @@
 
 1. 파일을 고쳐 `main`에 커밋한 뒤 `gh-pages`로도 올리면 1~2분 뒤 사이트에 반영됩니다(위 명령).
 2. 사진을 바꾸려면 `assets/`의 같은 이름 파일을 교체하면 됩니다. 지금 사이트가 쓰는 사진:
-   - `hero.jpg`(첫 화면), `studio.jpg`(공방 소개), `gallery-02.jpg`(치수 섹션), `outdoor.jpg`(오시는 길),
-     `model-w1.jpg`·`model-m1.jpg`·`model-w2.jpg`·`basic-boots.jpg`(작업 사진), `og-image.jpg`(SNS 공유 1200×630)
+   - `hero.jpg`(첫 화면), `studio.jpg`(공방 소개), `gallery-02.jpg`(치수 섹션), `outdoor.jpg`(오시는 길), `og-image.jpg`(SNS 공유 1200×630)
+   - `boots-2027-01.jpg` ~ `boots-2027-06.jpg`(2027년형 남성 기본 부츠 · 작업 사진 상단 6장, 900×1200)
+   - `model-w1.jpg`·`model-m1.jpg`·`model-w2.jpg`·`basic-boots.jpg`(그 밖의 기본 모델 · 작업 사진 아래 4장)
    - `gallery-01.jpg` ~ `gallery-09.jpg`는 이전 작업 사진으로, 지금 페이지에는 쓰이지 않습니다.
+   - 작업 사진은 빈 칸이 없도록 2027년형 6장은 3열 두 줄, 그 밖의 기본 모델 4장은 4열 한 줄(`.gallery__grid--four`, 좁은 화면 2열·1열)로 배치했습니다.
 3. 문구·연락처는 `index.html` 안에서 수정합니다. 구조화 데이터(JSON-LD)도 `index.html` `<head>`에 함께 있습니다.
 
 ## 방문자 수 집계 (화면에 나오지 않음)

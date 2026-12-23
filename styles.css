@@ -453,6 +453,28 @@ p{margin:0 0 1.15rem}
 @media (max-width:900px){.gallery__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){.gallery__grid{grid-template-columns:1fr}}
 
+/* 2027 lineup feature + balanced 4-up row */
+.gallery__feature{margin-bottom:clamp(3rem,6vw,4.8rem)}
+.gallery__feature-head{max-width:640px;margin-bottom:clamp(1.4rem,2.6vw,2rem)}
+.gallery__tag{
+  display:inline-block;margin:0 0 .9rem;padding:.28rem .7rem;
+  border:1px solid rgba(160,102,58,.5);
+  color:var(--tan);font-size:.66rem;font-weight:700;letter-spacing:.22em;
+}
+.gallery__title{
+  margin:0 0 .7rem;font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.35rem,2.3vw,1.8rem);line-height:1.4;letter-spacing:-.02em;color:var(--ink);
+}
+.gallery__desc{margin:0;color:var(--muted);max-width:46em}
+.gallery__more{border-top:1px solid var(--line);padding-top:clamp(1.8rem,3.4vw,2.8rem)}
+.gallery__sub{
+  margin:0 0 1.2rem;font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.02rem,1.5vw,1.2rem);letter-spacing:-.01em;color:var(--ink);
+}
+.gallery__grid--four{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.gallery__grid--four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.gallery__grid--four{grid-template-columns:1fr}}
+
 /* lightbox */
 .lb{
   position:fixed;inset:0;z-index:300;
